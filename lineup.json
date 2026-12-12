@@ -1,35 +1,19 @@
 {
-  "createdAt": "2026-12-04T21:43:50.694Z",
+  "createdAt": "2026-12-12T06:50:22.859Z",
   "movies": [
-    {
-      "title": "薬屋のひとりごと 偽りの妃と最後の舞台",
-      "broadcastDate": "2026.12.11",
-      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8453a6fd9e35957d13ae20ce9dc8812bec1615e1.jpg",
-      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261211",
-      "lineupId": "659",
-      "mitaiCount": "19935",
-      "raw": {
-        "href": "/lineup/20261211",
-        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8453a6fd9e35957d13ae20ce9dc8812bec1615e1.jpg",
-        "date": "2026.12.11放送",
-        "lineupid": "659",
-        "mitai": "19935",
-        "title": "薬屋のひとりごと 偽りの妃と最後の舞台"
-      }
-    },
     {
       "title": "ミッキーのクリスマススペシャル",
       "broadcastDate": "2026.12.18",
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a7736824313c4e048be4f240675350091791be68.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261218",
       "lineupId": "660",
-      "mitaiCount": "7802",
+      "mitaiCount": "13130",
       "raw": {
         "href": "/lineup/20261218",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a7736824313c4e048be4f240675350091791be68.jpg",
         "date": "2026.12.18放送",
         "lineupid": "660",
-        "mitai": "7802",
+        "mitai": "13130",
         "title": "ミッキーのクリスマススペシャル"
       }
     },
@@ -39,14 +23,46 @@
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261225",
       "lineupId": "661",
-      "mitaiCount": "3083",
+      "mitaiCount": "8750",
       "raw": {
         "href": "/lineup/20261225",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
         "date": "2026.12.25放送",
         "lineupid": "661",
-        "mitai": "3083",
+        "mitai": "8750",
         "title": "ホーム・アローン3"
+      }
+    },
+    {
+      "title": "天空の城ラピュタ",
+      "broadcastDate": "2027.1.8",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270108",
+      "lineupId": "662",
+      "mitaiCount": "3397",
+      "raw": {
+        "href": "/lineup/20270108",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
+        "date": "2027.1.8放送",
+        "lineupid": "662",
+        "mitai": "3397",
+        "title": "天空の城ラピュタ"
+      }
+    },
+    {
+      "title": "コクリコ坂から",
+      "broadcastDate": "2027.1.15",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270115",
+      "lineupId": "663",
+      "mitaiCount": "2621",
+      "raw": {
+        "href": "/lineup/20270115",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
+        "date": "2027.1.15放送",
+        "lineupid": "663",
+        "mitai": "2621",
+        "title": "コクリコ坂から"
       }
     }
   ]
