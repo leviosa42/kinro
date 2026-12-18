@@ -1,35 +1,19 @@
 {
-  "createdAt": "2026-12-12T06:50:22.859Z",
+  "createdAt": "2026-12-18T18:30:16.545Z",
   "movies": [
-    {
-      "title": "ミッキーのクリスマススペシャル",
-      "broadcastDate": "2026.12.18",
-      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a7736824313c4e048be4f240675350091791be68.jpg",
-      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261218",
-      "lineupId": "660",
-      "mitaiCount": "13130",
-      "raw": {
-        "href": "/lineup/20261218",
-        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a7736824313c4e048be4f240675350091791be68.jpg",
-        "date": "2026.12.18放送",
-        "lineupid": "660",
-        "mitai": "13130",
-        "title": "ミッキーのクリスマススペシャル"
-      }
-    },
     {
       "title": "ホーム・アローン3",
       "broadcastDate": "2026.12.25",
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261225",
       "lineupId": "661",
-      "mitaiCount": "8750",
+      "mitaiCount": "14543",
       "raw": {
         "href": "/lineup/20261225",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
         "date": "2026.12.25放送",
         "lineupid": "661",
-        "mitai": "8750",
+        "mitai": "14543",
         "title": "ホーム・アローン3"
       }
     },
@@ -39,13 +23,13 @@
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270108",
       "lineupId": "662",
-      "mitaiCount": "3397",
+      "mitaiCount": "8293",
       "raw": {
         "href": "/lineup/20270108",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
         "date": "2027.1.8放送",
         "lineupid": "662",
-        "mitai": "3397",
+        "mitai": "8293",
         "title": "天空の城ラピュタ"
       }
     },
@@ -55,14 +39,30 @@
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270115",
       "lineupId": "663",
-      "mitaiCount": "2621",
+      "mitaiCount": "6213",
       "raw": {
         "href": "/lineup/20270115",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
         "date": "2027.1.15放送",
         "lineupid": "663",
-        "mitai": "2621",
+        "mitai": "6213",
         "title": "コクリコ坂から"
+      }
+    },
+    {
+      "title": "カイジ 人生逆転ゲーム",
+      "broadcastDate": "2027.1.22",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/92df6d2cc70ddc9caa5de9a1782a8c32748c2200.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270122",
+      "lineupId": "664",
+      "mitaiCount": "968",
+      "raw": {
+        "href": "/lineup/20270122",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/92df6d2cc70ddc9caa5de9a1782a8c32748c2200.jpg",
+        "date": "2027.1.22放送",
+        "lineupid": "664",
+        "mitai": "968",
+        "title": "カイジ 人生逆転ゲーム"
       }
     }
   ]
