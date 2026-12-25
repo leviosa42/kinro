@@ -1,35 +1,19 @@
 {
-  "createdAt": "2026-12-18T18:30:16.545Z",
+  "createdAt": "2026-12-25T19:29:39.014Z",
   "movies": [
-    {
-      "title": "ホーム・アローン3",
-      "broadcastDate": "2026.12.25",
-      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
-      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20261225",
-      "lineupId": "661",
-      "mitaiCount": "14543",
-      "raw": {
-        "href": "/lineup/20261225",
-        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/bff948631154de17a59834bb10a34a174de2c626.jpg",
-        "date": "2026.12.25放送",
-        "lineupid": "661",
-        "mitai": "14543",
-        "title": "ホーム・アローン3"
-      }
-    },
     {
       "title": "天空の城ラピュタ",
       "broadcastDate": "2027.1.8",
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270108",
       "lineupId": "662",
-      "mitaiCount": "8293",
+      "mitaiCount": "12574",
       "raw": {
         "href": "/lineup/20270108",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/91f410d1b5c50ba968502bece8afb6688996cab1.jpg",
         "date": "2027.1.8放送",
         "lineupid": "662",
-        "mitai": "8293",
+        "mitai": "12574",
         "title": "天空の城ラピュタ"
       }
     },
@@ -39,13 +23,13 @@
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270115",
       "lineupId": "663",
-      "mitaiCount": "6213",
+      "mitaiCount": "8651",
       "raw": {
         "href": "/lineup/20270115",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/8e0ab0e9e95d21f4d51a3954ecc3032af9ffda33.jpg",
         "date": "2027.1.15放送",
         "lineupid": "663",
-        "mitai": "6213",
+        "mitai": "8651",
         "title": "コクリコ坂から"
       }
     },
@@ -55,14 +39,62 @@
       "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/92df6d2cc70ddc9caa5de9a1782a8c32748c2200.jpg",
       "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270122",
       "lineupId": "664",
-      "mitaiCount": "968",
+      "mitaiCount": "2016",
       "raw": {
         "href": "/lineup/20270122",
         "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/92df6d2cc70ddc9caa5de9a1782a8c32748c2200.jpg",
         "date": "2027.1.22放送",
         "lineupid": "664",
-        "mitai": "968",
+        "mitai": "2016",
         "title": "カイジ 人生逆転ゲーム"
+      }
+    },
+    {
+      "title": "ハリー・ポッターと賢者の石",
+      "broadcastDate": "2027.1.29",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/cb282b683286971c5121587f23dbdd487303ea9e.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270129",
+      "lineupId": "665",
+      "mitaiCount": "1303",
+      "raw": {
+        "href": "/lineup/20270129",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/cb282b683286971c5121587f23dbdd487303ea9e.jpg",
+        "date": "2027.1.29放送",
+        "lineupid": "665",
+        "mitai": "1303",
+        "title": "ハリー・ポッターと賢者の石"
+      }
+    },
+    {
+      "title": "ハリー・ポッターと秘密の部屋",
+      "broadcastDate": "2027.2.5",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/9a858b27c68e8a3d11436de1921c96bbd32e4516.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270205",
+      "lineupId": "666",
+      "mitaiCount": "652",
+      "raw": {
+        "href": "/lineup/20270205",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/9a858b27c68e8a3d11436de1921c96bbd32e4516.jpg",
+        "date": "2027.2.5放送",
+        "lineupid": "666",
+        "mitai": "652",
+        "title": "ハリー・ポッターと秘密の部屋"
+      }
+    },
+    {
+      "title": "ハリー・ポッターとアズカバンの囚人",
+      "broadcastDate": "2027.2.12",
+      "thumbnailUrl": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a1b0bc3ebff404dec8317117aba70100f13a6ed8.jpg",
+      "articleUrl": "https://kinro.ntv.co.jp/lineup/lineup/20270212",
+      "lineupId": "667",
+      "mitaiCount": "693",
+      "raw": {
+        "href": "/lineup/20270212",
+        "src": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a1b0bc3ebff404dec8317117aba70100f13a6ed8.jpg",
+        "date": "2027.2.12放送",
+        "lineupid": "667",
+        "mitai": "693",
+        "title": "ハリー・ポッターとアズカバンの囚人"
       }
     }
   ]
